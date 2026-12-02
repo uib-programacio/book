@@ -2,15 +2,6 @@
 
 ---
 
-## Índex
-
-1. Llenguatges compilats i interpretats
-2. El cas de Java
-3. Instal·lació de NetBeans i JDK
-4. Tipus d'errors
-
----
-
 ## Del codi font al codi màquina
 
 - L'ordinador només executa **codi màquina** (zeros i uns)
